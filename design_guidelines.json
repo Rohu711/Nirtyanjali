@@ -1,0 +1,146 @@
+{
+  "theme": "light",
+  "archetype": "1_Organic_Earthy",
+  "colors": {
+    "primary": "#2C1E16",
+    "primary_foreground": "#F9F6F0",
+    "secondary": "#C88A38",
+    "secondary_foreground": "#FFFFFF",
+    "background": "#F9F6F0",
+    "surface": "#F0EBE1",
+    "surface_foreground": "#2C1E16",
+    "border": "#E2D9C8",
+    "muted": "#8A7969",
+    "muted_foreground": "#F9F6F0",
+    "accent": "#D48C46",
+    "accent_foreground": "#FFFFFF"
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Cormorant Garamond",
+      "weights": ["300", "400", "500", "600"],
+      "tracking": "tracking-tight"
+    },
+    "body": {
+      "font_family": "Outfit",
+      "weights": ["300", "400", "500"],
+      "tracking": "tracking-normal"
+    },
+    "scales": {
+      "h1": "text-5xl sm:text-6xl lg:text-7xl",
+      "h2": "text-3xl sm:text-4xl lg:text-5xl",
+      "h3": "text-2xl sm:text-3xl",
+      "h4": "text-xl sm:text-2xl",
+      "body": "text-base sm:text-lg",
+      "small": "text-sm",
+      "overline": "text-xs tracking-[0.2em] uppercase"
+    }
+  },
+  "spacing": {
+    "section_padding": "py-20 sm:py-32",
+    "container_padding": "px-6 sm:px-12 lg:px-24",
+    "gap": "gap-8 sm:gap-12 lg:gap-16"
+  },
+  "components": {
+    "button": {
+      "style": "rounded-full px-8 py-3 font-medium transition-all duration-300",
+      "primary": "bg-[#2C1E16] text-[#F9F6F0] hover:bg-[#3E2723]",
+      "secondary": "bg-transparent border border-[#2C1E16] text-[#2C1E16] hover:bg-[#2C1E16] hover:text-[#F9F6F0]",
+      "accent": "bg-[#C88A38] text-white hover:bg-[#B3792F]"
+    },
+    "card": {
+      "style": "bg-[#F0EBE1] p-8 sm:p-12 rounded-none border border-[#E2D9C8] hover:shadow-lg transition-shadow duration-300",
+      "radius": "rounded-none"
+    },
+    "header": {
+      "style": "fixed top-0 w-full z-50 backdrop-blur-xl bg-[#F9F6F0]/80 border-b border-[#E2D9C8]/50 transition-all duration-300"
+    }
+  },
+  "media": {
+    "logo": "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/nl74eqbq_Add%20a%20heading.png",
+    "hero_image": "https://images.pexels.com/photos/26856873/pexels-photo-26856873.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "about_image": "https://images.unsplash.com/photo-1524080909555-5ca9077eaeaf?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHwzfHxpbmRpYW4lMjBjbGFzc2ljYWwlMjBkYW5jZXJ8ZW58MHx8fHwxNzgyNDk0MjM3fDA&ixlib=rb-4.1.0&q=85",
+    "curriculum_image": "https://images.pexels.com/photos/30481580/pexels-photo-30481580.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "gallery": [
+      "https://images.unsplash.com/photo-1747462105000-3ffcbfbdd6f5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHw0fHxpbmRpYW4lMjBjbGFzc2ljYWwlMjBkYW5jZXJ8ZW58MHx8fHwxNzgyNDk0MjM3fDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1463592177119-bab2a00f3ccb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHwyfHxpbmRpYW4lMjBjbGFzc2ljYWwlMjBkYW5jZXJ8ZW58MHx8fHwxNzgyNDk0MjM3fDA&ixlib=rb-4.1.0&q=85",
+      "https://images.pexels.com/photos/15586070/pexels-photo-15586070.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.unsplash.com/photo-1652111132299-ff1056c87b35?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxNzV8MHwxfHNlYXJjaHwzfHxiaGFyYXRhbmF0eWFtJTIwZGFuY2VyfGVufDB8fHx8MTc4MjQ5NDIzN3ww&ixlib=rb-4.1.0&q=85"
+    ]
+  },
+  "pages": {
+    "home": {
+      "sections": [
+        {
+          "name": "Hero",
+          "layout": "grid md:grid-cols-2 gap-12 items-center min-h-[90vh]",
+          "content": "Dancer photo on left, Logo wordmark on right + 'BHARATANATYAM TRAINING INSTITUTE' caption + 'Curriculum and Batches' pill button. Background ivory."
+        },
+        {
+          "name": "Intro",
+          "layout": "max-w-4xl mx-auto text-center py-24",
+          "content": "Brief institute intro highlighting 'Guru-Shishya Parampara'."
+        }
+      ]
+    },
+    "about": {
+      "sections": [
+        {
+          "name": "Institute History",
+          "layout": "editorial-split text-left",
+          "content": "Est. 2011 by Smt. Dipti Rohan Masurkar. Affiliated to Nalanda Dance Research Centre."
+        },
+        {
+          "name": "Guru Profile",
+          "layout": "image-left-text-right with ample whitespace",
+          "content": "Dipti Rohan Masurkar bio. BPA & MPA First Class."
+        }
+      ]
+    },
+    "curriculum": {
+      "sections": [
+        {
+          "name": "Batches",
+          "layout": "grid md:grid-cols-12 gap-12",
+          "content": "Left (col-span-4): Brief intro paragraph. Right (col-span-8): List of courses (Standard 7-year, Intermediate & Advanced, Short-term)."
+        },
+        {
+          "name": "Admissions",
+          "layout": "bg-surface py-20 px-12 text-center",
+          "content": "Admissions Open highlight section showing both branches."
+        }
+      ]
+    },
+    "gallery": {
+      "sections": [
+        {
+          "name": "Photo Grid",
+          "layout": "masonry or bento-grid with hover effects",
+          "content": "Grid of performance/class images."
+        }
+      ]
+    },
+    "contact": {
+      "sections": [
+        {
+          "name": "Contact Info & Form",
+          "layout": "grid md:grid-cols-2 gap-16",
+          "content": "Left: Phone, Branch addresses. Right: Simple inquiry form."
+        }
+      ]
+    }
+  },
+  "animation": {
+    "scroll_reveal": "opacity-0 translate-y-8 transition-all duration-700 ease-out data-[in-view='true']:opacity-100 data-[in-view='true']:translate-y-0",
+    "image_hover": "hover:scale-105 transition-transform duration-700"
+  },
+  "instructions_to_main_agent": [
+    "Install lucide-react for icons.",
+    "Install framer-motion for smooth scroll reveals.",
+    "Use pure HTML/Tailwind for marketing layouts. Avoid Shadcn Cards for creative sections to maintain editorial feel.",
+    "Typography: Import 'Cormorant Garamond' (300, 400, 500) and 'Outfit' (300, 400, 500) from Google Fonts.",
+    "Implement a custom hero treatment mirroring the reference: Bharatanatyam dancer on left, Logo wordmark on right, caption below, pill button.",
+    "Ensure all interactive elements have data-testid attributes.",
+    "Use the provided image URLs as placeholders until the user uploads their own."
+  ]
+}
