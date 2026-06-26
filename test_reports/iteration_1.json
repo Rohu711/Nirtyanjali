@@ -1,0 +1,29 @@
+{
+  "summary": "First-finish smoke test of Nrityanjali site. Backend (4/4 endpoints) and frontend (all 9 key UI flows) pass. Contact end-to-end (form -> POST /api/contact -> Mongo -> success toast) verified.",
+  "tested_scope": ["backend", "frontend", "integration"],
+  "passed": [
+    "GET /api/ -> 200 {ok:true}",
+    "GET /api/health -> 200 {status:healthy}",
+    "POST /api/contact valid -> 201, returns id + created_at",
+    "POST /api/contact missing fields -> 422",
+    "POST /api/contact invalid email -> 422",
+    "GET /api/contact -> 200, array sorted by created_at desc",
+    "Home / loads with Nrityanjali wordmark + 'Curriculum & Batches' & 'Meet the Guru' CTAs",
+    "Top nav data-testid nav-link-{home,about,curriculum,gallery,contact} routes correctly",
+    "About page renders institute + guru (Dipti/Bharatanatyam) content",
+    "Curriculum page shows A.1, A.2, B.3 codes and both Sector 10 & Sector 20 addresses",
+    "Gallery tile (gallery-tile-0) opens lightbox; gallery-lightbox-close closes it",
+    "Contact form valid submit -> success toast 'Thank you — we will be in touch shortly.'",
+    "Empty contact form blocked by HTML5 native validation (Please fill out this field) - submission prevented",
+    "Footer shows +91 8369315481 and both Sector 10 + Sector 20 branch addresses",
+    "Mobile menu: nav-mobile-toggle opens mobile-menu on 390px viewport"
+  ],
+  "failed": [],
+  "notes": [
+    "Empty-form validation relies on HTML5 native required attribute instead of a sonner error toast. This still prevents submission and is acceptable UX; if a custom error toast is desired, add explicit JS validation before POST."
+  ],
+  "action_items": [],
+  "success_rate": {"backend": "100%", "frontend": "100%"},
+  "retest_needed": false,
+  "full_testing_deferred": true
+}
