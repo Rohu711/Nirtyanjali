@@ -49,7 +49,7 @@ export default function Home() {
               <Link to="/curriculum" data-testid="home-cta-curriculum" className="btn-gold">
                 Curriculum &amp; Batches <ArrowUpRight size={16} />
               </Link>
-              <Link to="/about" data-testid="home-cta-about" className="btn-outline">
+              <Link to="/guru" data-testid="home-cta-about" className="btn-outline">
                 Meet the Guru
               </Link>
             </div>

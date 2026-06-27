@@ -35,6 +35,7 @@ export default function Footer() {
             {[
               ["Home", "/"],
               ["About", "/about"],
+              ["Guru", "/guru"],
               ["Curriculum", "/curriculum"],
               ["Gallery", "/gallery"],
               ["Contact", "/contact"],

@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { MEDIA, SITE } from "../lib/site";
 import Reveal from "../components/site/Reveal";
 
@@ -86,105 +87,53 @@ export default function About() {
         </div>
       </section>
 
-      {/* Guru — long form */}
+      {/* Guru — teaser, full bio lives on /guru */}
       <section className="section-y bg-[var(--surface)]">
         <div className="container-x">
-          <div className="grid lg:grid-cols-12 gap-12">
+          <div className="grid lg:grid-cols-12 gap-12 items-center">
             <Reveal className="lg:col-span-5">
-              <div className="overline text-[var(--gold-deep)]">The Guru</div>
-              <h2 className="font-display text-5xl sm:text-6xl lg:text-7xl mt-4 text-[var(--ink)] leading-[1.02]">
-                Smt. Dipti Rohan Masurkar
-              </h2>
-              <div className="mt-6 overline">BPA &middot; MPA &middot; First Class</div>
-              <p className="mt-2 text-sm text-[var(--ink-soft)]">
-                Nalanda Nrityakala Mahavidyalaya, Mumbai University
-              </p>
-              <div className="mt-10 grain overflow-hidden">
+              <div className="grain overflow-hidden">
                 <img
                   src={MEDIA.guruPortrait}
                   alt="Guru Dipti Rohan Masurkar"
-                  className="w-full h-[55vh] object-cover"
+                  className="w-full h-[55vh] object-cover object-top"
                 />
               </div>
             </Reveal>
 
-            <div className="lg:col-span-7 space-y-7 text-[var(--ink-soft)] text-lg leading-relaxed lg:pl-10">
+            <div className="lg:col-span-7 lg:pl-8">
               <Reveal>
-                <p>
-                  Guru Dipti Rohan Masurkar discovered Bharatanatyam at the age of six —
-                  and from that first encounter, her relationship with the art form was
-                  never casual. What began as a child’s curiosity deepened, over decades,
-                  into a vocation: to learn the dance with rigour, to perform it with
-                  devotion, and to pass it on without dilution.
-                </p>
+                <div className="overline text-[var(--gold-deep)]">The Guru</div>
               </Reveal>
               <Reveal delay={120}>
-                <p>
-                  Her academic foundation is uncommon in its depth. Dipti holds a Bachelor
-                  and Master of Performing Arts in Dance, both with First Class from
-                  Nalanda Nrityakala Mahavidyalaya — one of India’s most respected
-                  institutions for classical dance scholarship. This grounding is visible
-                  in her teaching: the lines are correct, the geometry of each pose is
-                  precise, and no shortcut is permitted in the pursuit of form.
+                <h2 className="font-display text-5xl sm:text-6xl lg:text-7xl mt-4 text-[var(--ink)] leading-[1.02]">
+                  Smt. Dipti Rohan Masurkar
+                </h2>
+              </Reveal>
+              <Reveal delay={200}>
+                <div className="mt-6 overline">BPA &middot; MPA &middot; First Class</div>
+                <p className="mt-2 text-sm text-[var(--ink-soft)]">
+                  Nalanda Nrityakala Mahavidyalaya, Mumbai University
                 </p>
               </Reveal>
-              <Reveal delay={180}>
-                <p>
-                  She considers herself fortunate to have trained under luminaries
-                  including <em>Padmashree Dr. Kanak Rele</em> and{" "}
-                  <em>Acharya Malati Agneswaran</em> — teachers whose own mastery set an
-                  uncompromising standard that she carries into every class she holds.
-                </p>
-              </Reveal>
-              <Reveal delay={240}>
-                <p>
-                  Before founding Nrityanjali, she taught at several of Navi Mumbai’s
-                  reputed schools and dance institutions, sharpening her pedagogy across
-                  age groups and contexts.
-                </p>
-              </Reveal>
-              <Reveal delay={300}>
-                <p>
-                  In 2011, she established <em>Nrityanjali — The Dance Culture</em> in
-                  Kharghar, affiliated to Nalanda Dance Research Centre and Akhil Bhartiya
-                  Gandharva Mahavidyalaya. The institute was born from a clear conviction:
-                  that Bharatanatyam must be transmitted not merely as technique, but as a
-                  complete civilisational inheritance — its aesthetics, its spiritual
-                  grammar, and the discipline of the guru-shishya relationship intact.
+              <Reveal delay={280}>
+                <p className="mt-8 text-[var(--ink-soft)] text-lg leading-relaxed max-w-2xl">
+                  She discovered Bharatanatyam at six and never let it go. Trained
+                  under <em>Padmashree Dr. Kanak Rele</em> and{" "}
+                  <em>Acharya Malati Agneswaran</em>, Dipti founded Nrityanjali in
+                  2011 with a clear conviction: that this art must be transmitted
+                  whole — its aesthetics, its spiritual grammar, and the
+                  guru-shishya relationship intact.
                 </p>
               </Reveal>
               <Reveal delay={360}>
-                <p>
-                  Her students range from five-year-olds taking their first steps in
-                  araimandi, to working professionals and mothers who return to the art
-                  as adults. In an era where screens fragment attention and stillness is
-                  increasingly rare, she regards Bharatanatyam as one of the few
-                  disciplines that trains the mind and the body simultaneously —
-                  demanding concentration, physical presence, and an awareness of rhythm
-                  that no algorithm can replicate.
-                </p>
-              </Reveal>
-              <Reveal delay={420}>
-                <p>
-                  Over fifteen years, her students have performed on stages across Mumbai,
-                  Navi Mumbai, Goa, Chennai, and Singapore, won national-level
-                  competitions, and — most significantly — presented their Arangetrams:
-                  the formal debut that marks a dancer’s readiness to stand before an
-                  audience alone. That milestone, for Dipti, is the truest measure of her work.
-                </p>
-              </Reveal>
-              <Reveal delay={480}>
-                <blockquote className="border-l-2 border-[var(--gold)] pl-6 italic font-display text-2xl text-[var(--ink)]">
-                  “Bharatanatyam is as deep as you are willing to dive into it.
-                  The dancer, at every stage, remains a student first.”
-                </blockquote>
-              </Reveal>
-              <Reveal delay={540}>
-                <p>
-                  She continues to take lessons from her Guru, Acharya Malati Agneswaran,
-                  steadily working through the finer and more demanding aspects of the
-                  art — modelling for her students the most important lesson of the tradition.
-                </p>
+                <Link
+                  to="/guru"
+                  data-testid="about-link-guru"
+                  className="mt-8 inline-flex items-center gap-2 link-underline text-sm tracking-widest uppercase text-[var(--ink)]"
+                >
+                  Read her full journey &rarr;
+                </Link>
               </Reveal>
             </div>
           </div>

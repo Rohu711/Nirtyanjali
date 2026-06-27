@@ -41,7 +41,7 @@ export const MEDIA = {
   hero: "https://images.pexels.com/photos/26856873/pexels-photo-26856873.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=900&w=940",
   about: "https://images.unsplash.com/photo-1524080909555-5ca9077eaeaf?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHwzfHxpbmRpYW4lMjBjbGFzc2ljYWwlMjBkYW5jZXJ8ZW58MHx8fHwxNzgyNDk0MjM3fDA&ixlib=rb-4.1.0&q=85",
   curriculum: "https://images.pexels.com/photos/30481580/pexels-photo-30481580.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=900&w=940",
-  guruPortrait: "https://images.unsplash.com/photo-1463592177119-bab2a00f3ccb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHwyfHxpbmRpYW4lMjBjbGFzc2ljYWwlMjBkYW5jZXJ8ZW58MHx8fHwxNzgyNDk0MjM3fDA&ixlib=rb-4.1.0&q=85",
+  guruPortrait: "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/d5g2c7xl_AMMU6751.jpg",
   gallery: [
     "https://images.unsplash.com/photo-1747462105000-3ffcbfbdd6f5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHw0fHxpbmRpYW4lMjBjbGFzc2ljYWwlMjBkYW5jZXJ8ZW58MHx8fHwxNzgyNDk0MjM3fDA&ixlib=rb-4.1.0&q=85",
     "https://images.unsplash.com/photo-1463592177119-bab2a00f3ccb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHwyfHxpbmRpYW4lMjBjbGFzc2ljYWwlMjBkYW5jZXJ8ZW58MHx8fHwxNzgyNDk0MjM3fDA&ixlib=rb-4.1.0&q=85",
