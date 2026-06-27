@@ -38,19 +38,19 @@ export const SITE = {
 
 export const MEDIA = {
   logo: "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/nl74eqbq_Add%20a%20heading.png",
-  hero: "https://images.pexels.com/photos/26856873/pexels-photo-26856873.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=900&w=940",
-  about: "https://images.unsplash.com/photo-1524080909555-5ca9077eaeaf?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHwzfHxpbmRpYW4lMjBjbGFzc2ljYWwlMjBkYW5jZXJ8ZW58MHx8fHwxNzgyNDk0MjM3fDA&ixlib=rb-4.1.0&q=85",
-  curriculum: "https://images.pexels.com/photos/30481580/pexels-photo-30481580.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=900&w=940",
+  hero: "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/isj5t5kj__MG_8062.jpg",
+  heroSecondary: "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/0pc1qs7k_DSC_3870.jpg",
+  about: "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/4dfealqn_DSC_1208.jpg",
+  curriculum: "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/o9d5q0h0_DSC_3454.jpg",
   guruPortrait: "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/d5g2c7xl_AMMU6751.jpg",
+  duet: "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/vas8mcaq_DSC_4530.jpg",
   gallery: [
-    "https://images.unsplash.com/photo-1747462105000-3ffcbfbdd6f5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHw0fHxpbmRpYW4lMjBjbGFzc2ljYWwlMjBkYW5jZXJ8ZW58MHx8fHwxNzgyNDk0MjM3fDA&ixlib=rb-4.1.0&q=85",
-    "https://images.unsplash.com/photo-1463592177119-bab2a00f3ccb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHwyfHxpbmRpYW4lMjBjbGFzc2ljYWwlMjBkYW5jZXJ8ZW58MHx8fHwxNzgyNDk0MjM3fDA&ixlib=rb-4.1.0&q=85",
-    "https://images.pexels.com/photos/15586070/pexels-photo-15586070.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=900&w=940",
-    "https://images.unsplash.com/photo-1652111132299-ff1056c87b35?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxNzV8MHwxfHNlYXJjaHwzfHxiaGFyYXRhbmF0eWFtJTIwZGFuY2VyfGVufDB8fHx8MTc4MjQ5NDIzN3ww&ixlib=rb-4.1.0&q=85",
-    "https://images.pexels.com/photos/26856873/pexels-photo-26856873.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=900&w=940",
-    "https://images.pexels.com/photos/30481580/pexels-photo-30481580.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=900&w=940",
-    "https://images.unsplash.com/photo-1524080909555-5ca9077eaeaf?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHwzfHxpbmRpYW4lMjBjbGFzc2ljYWwlMjBkYW5jZXJ8ZW58MHx8fHwxNzgyNDk0MjM3fDA&ixlib=rb-4.1.0&q=85",
-    "https://images.unsplash.com/photo-1747462105000-3ffcbfbdd6f5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHw0fHxpbmRpYW4lMjBjbGFzc2ljYWwlMjBkYW5jZXJ8ZW58MHx8fHwxNzgyNDk0MjM3fDA&ixlib=rb-4.1.0&q=85",
+    "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/isj5t5kj__MG_8062.jpg",
+    "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/4dfealqn_DSC_1208.jpg",
+    "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/o9d5q0h0_DSC_3454.jpg",
+    "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/0pc1qs7k_DSC_3870.jpg",
+    "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/vas8mcaq_DSC_4530.jpg",
+    "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/d5g2c7xl_AMMU6751.jpg",
   ],
 };
 
