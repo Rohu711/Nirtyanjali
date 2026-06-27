@@ -2,6 +2,8 @@
 export const SITE = {
   name: "Nrityanjali",
   tagline: "the dance culture",
+  fullName: "Nrityanjali — The Dance Culture",
+  logo: "/logo.png",
   shortDescription: "Bharatanatyam Training Institute",
   phone: "+91 8369315481",
   phoneHref: "tel:+918369315481",
@@ -56,27 +58,41 @@ export const MEDIA = {
 
 export const COURSES = [
   {
-    code: "A.1",
+    code: "A",
     group: "Batch Course",
-    name: "Standard Course",
-    duration: "7 Years",
+    name: "Standard — 7-Year Course",
+    duration: "7 Years · Exams optional",
     description:
-      "The complete syllabus — from foundational adavus and araimandi through varnams, padams and tillanas. A patient, formal arc culminating in performance readiness.",
+      "The complete syllabus — from foundational adavus and araimandi through varnams, padams and tillanas. Affiliated to Nalanda Dance Research Centre and Akhil Bhartiya Gandharva Mahavidyalaya; students may appear for the affiliated examinations, but it is entirely optional.",
   },
   {
-    code: "A.2",
+    code: "B",
     group: "Batch Course",
     name: "Intermediate & Advanced",
-    duration: "Continuing students",
+    duration: "For continuing students",
     description:
-      "For students who have completed at least one year of training and are ready for deeper repertoire, abhinaya and stagecraft.",
+      "For students who have already reached a certain stage in their training and are ready for deeper repertoire, abhinaya, and stagecraft.",
   },
   {
-    code: "B.3",
-    group: "Private — At-Class & Online",
-    name: "Short Term — Competitions",
+    code: "C",
+    group: "Private — One-to-One",
+    name: "Private Training",
+    duration: "At-class or Online",
+    description:
+      "The same Standard or Intermediate curriculum, taught one-to-one rather than in a batch. For students who prefer individual attention — at-studio or online.",
+  },
+  {
+    code: "D",
+    group: "Short Term",
+    name: "Choreography & Preparation",
     duration: "Project-based",
     description:
-      "Intensive private coaching to prepare for competitions, auditions and stage appearances. Focused, choreographed, and one-to-one.",
+      "Focused, short-duration training built around a specific goal — a competition, a stage event, or preparation for an exam.",
   },
 ];
+
+export const ELIGIBILITY = {
+  ageFrom: "5 years",
+  ageTo: "No upper age limit",
+  note: "Open to children, working professionals and adults returning to the art.",
+};

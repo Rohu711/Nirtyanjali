@@ -57,30 +57,11 @@ export default function Guru() {
                 <em> Bachelor of Performing Arts</em> and a
                 <em> Master of Performing Arts in Dance</em>, both with First Class
                 from Nalanda Nrityakala Mahavidyalaya, Mumbai University — one of
-                India&rsquo;s most respected institutions for classical dance
-                scholarship. This formal grounding is visible in her teaching: the
+                respected institutions for Bharatanatyam scholarship. This
+                formal grounding is visible in her teaching: the
                 lines are correct, the geometry of each pose is precise, and no
                 shortcut is permitted in the pursuit of form.
               </p>
-            </Reveal>
-
-            <Reveal delay={180}>
-              <div className="grid sm:grid-cols-2 gap-6 py-6 border-y border-[var(--border)] my-2">
-                <div>
-                  <div className="overline text-[var(--gold-deep)]">Trained under</div>
-                  <ul className="mt-3 space-y-1 text-[var(--ink)] font-display text-xl">
-                    <li>Padmashree Dr. Kanak Rele</li>
-                    <li>Acharya Malati Agneswaran</li>
-                  </ul>
-                </div>
-                <div>
-                  <div className="overline text-[var(--gold-deep)]">Founded</div>
-                  <div className="mt-3 font-display text-xl text-[var(--ink)]">
-                    Nrityanjali — The Dance Culture
-                  </div>
-                  <div className="mt-1 text-sm">Kharghar, Navi Mumbai · 2011</div>
-                </div>
-              </div>
             </Reveal>
 
             <Reveal delay={220}>
@@ -110,8 +91,8 @@ export default function Guru() {
             <Reveal delay={340}>
               <p>
                 Today, with over fifteen years of teaching experience behind her,
-                Nrityanjali has become a quietly reputed name in the classical
-                dance landscape of Navi Mumbai. Her students range from
+                Nrityanjali — The Dance Culture has become a quietly reputed name
+                in the Bharatanatyam landscape of Navi Mumbai. Her students range from
                 five-year-olds taking their first steps in araimandi, to working
                 professionals and mothers who return to the art as adults. Dipti
                 sees this breadth as central to her mission.
@@ -167,21 +148,14 @@ export default function Guru() {
 
       {/* Stage credits strip */}
       <section className="bg-[var(--surface)] section-y">
-        <div className="container-x">
+        <div className="container-x max-w-4xl">
           <Reveal>
-            <div className="divider-ornament overline">Students have performed at</div>
+            <div className="divider-ornament overline">A note from the Guru</div>
           </Reveal>
           <Reveal delay={120}>
-            <div className="mt-10 grid grid-cols-2 sm:grid-cols-5 gap-6 text-center">
-              {["Mumbai", "Navi Mumbai", "Goa", "Chennai", "Singapore"].map((city) => (
-                <div
-                  key={city}
-                  className="font-display text-2xl sm:text-3xl text-[var(--ink)] py-6 border-y border-[var(--border)]"
-                >
-                  {city}
-                </div>
-              ))}
-            </div>
+            <p className="mt-8 font-display text-3xl sm:text-4xl text-[var(--ink)] leading-snug">
+              “The dancer, at every stage, remains a student first.”
+            </p>
           </Reveal>
         </div>
       </section>

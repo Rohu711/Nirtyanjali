@@ -1,0 +1,24 @@
+{
+  "summary": "Iteration 2 frontend-only verification of UX/copy bug fixes for Nrityanjali — The Dance Culture. Ran a comprehensive Playwright sweep covering Nav, Footer, Home, About, Guru, Curriculum, and mobile responsiveness. All 12 requested bug-fix items pass. Guru portrait now shows the face clearly inside a cream mat with a gold hairline border — no temple arch, no lotus, no corner ornaments. Logo (/logo.png) is correctly applied in Nav and Footer with computed mix-blend-mode: multiply. Enquire button is removed from desktop nav and mobile menu. Home hero shows no stats dashboard, intro mentions Bharatanatyam (not 'classical dance'), and 4 course pillars render. About H1 updated to the new copy and 'classical arts' phrasing removed from the institute paragraph. Guru bio uses 'Bharatanatyam scholarship' and 'Bharatanatyam landscape of Navi Mumbai'. Curriculum exposes 4 course cards A/B/C/D with correct names, affiliations, and Eligibility callout ('5 years' / 'No upper age limit'). Mobile (390x844): hamburger toggles, no horizontal scroll on any page, no WhatsApp/Enquire CTA in mobile menu. Footer heading reads 'Visit or Call' and copyright shows the full brand name. Note: Initial pass had 6 false-negative failures caused by Playwright inner_text returning uppercased text (CSS .overline { text-transform: uppercase }); re-ran with case-insensitive matching and all 68 assertions pass.",
+  "backend_issues": {"critical": [], "minor": []},
+  "frontend_issues": {
+    "ui_bugs": [],
+    "integration_issues": [],
+    "design_issues": []
+  },
+  "test_report_links": [],
+  "action_items": [],
+  "critical_code_review_comments": [
+    "Guru.jsx bio reads '— one of respected institutions for Bharatanatyam scholarship'. The article 'the' is missing — should likely be 'one of the most respected institutions' or 'one of the respected institutions'. Minor copy grammar issue.",
+    "Home.jsx pillar card array is hardcoded in JSX while Curriculum.jsx uses COURSES from site.js. Consider deriving the home pillars from the same COURSES source of truth to keep tag labels/descriptions in sync going forward.",
+    "Footer.jsx 'Visit or Call' heading uses Phone/MapPin icons — works well, but the 'Call' affordance is fine; consider adding a tel: link wrap on the phone block (already present via SITE.phoneHref — good)."
+  ],
+  "updated_files": [],
+  "success_rate": {"backend": "n/a (not tested per request)", "frontend": "100%"},
+  "test_credentials": "n/a",
+  "seed_data_creation": "none",
+  "retest_needed": false,
+  "main_agent_can_self_test": true,
+  "context_for_next_testing_agent": "Iteration 2 verified all 12 UX/copy bug fixes for Nrityanjali. Backend was not retested per request — POST /api/contact remains untested in this iteration but was validated in iteration 1. If running text-content assertions with Playwright, remember that elements with class .overline carry text-transform: uppercase, so inner_text returns uppercase strings — use .lower() before substring search. The Guru portrait now uses FramedPortrait with aspect-[4/5] and objectPosition 'center 18%' — face is fully visible at all viewports tested (1920x1080 and 390x844).",
+  "rca of the issue": "n/a — no live bugs found this iteration."
+}

@@ -10,12 +10,12 @@ export default function Footer() {
     >
       <div className="container-x py-16 grid gap-12 md:grid-cols-12">
         <div className="md:col-span-5">
-          <div className="font-display text-3xl text-[var(--ink)]">
-            {SITE.name}
-          </div>
-          <div className="overline mt-1 text-[var(--gold-deep)]">
-            {SITE.tagline}
-          </div>
+          <img
+            src={SITE.logo}
+            alt={SITE.fullName}
+            className="h-16 w-auto"
+            style={{ mixBlendMode: "multiply" }}
+          />
           <p className="mt-6 text-[var(--ink-soft)] max-w-md leading-relaxed">
             A Bharatanatyam training institute in Kharghar, Navi Mumbai.
             Established {SITE.founded} by {SITE.guru}. Rooted in the
@@ -54,7 +54,7 @@ export default function Footer() {
         </div>
 
         <div className="md:col-span-4">
-          <div className="overline mb-4">Visit / Contact</div>
+          <div className="overline mb-4">Visit or Call</div>
           <a
             href={SITE.phoneHref}
             data-testid="footer-phone"
@@ -80,7 +80,7 @@ export default function Footer() {
 
       <div className="border-t border-[var(--border)] container-x py-6 flex flex-col sm:flex-row items-center justify-between gap-3">
         <div className="text-xs text-[var(--muted)]">
-          © {new Date().getFullYear()} {SITE.name} — {SITE.tagline}. All rights reserved.
+          © {new Date().getFullYear()} {SITE.fullName}. All rights reserved.
         </div>
         <div className="overline">Bharatanatyam · Kharghar · Navi Mumbai</div>
       </div>

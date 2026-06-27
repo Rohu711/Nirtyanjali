@@ -16,7 +16,7 @@ export default function Home() {
           <div className="relative h-[60vh] lg:h-[80vh] overflow-hidden">
             <img
               src={MEDIA.hero}
-              alt="Bharatanatyam dancer"
+              alt="Bharatanatyam — students of Nrityanjali"
               className="w-full h-full object-cover"
             />
             <div className="absolute bottom-6 left-6 overline text-white/90 mix-blend-difference">
@@ -31,16 +31,16 @@ export default function Home() {
             <div className="hero-eyebrow">Bharatanatyam Training Institute</div>
           </Reveal>
           <Reveal delay={120}>
-            <h1 className="mt-6 font-display text-5xl sm:text-6xl lg:text-7xl leading-[0.95] text-[var(--ink)]">
-              {SITE.name}
+            <h1 className="mt-6 font-display text-5xl sm:text-6xl lg:text-7xl leading-[0.98] text-[var(--ink)]">
+              Nrityanjali
               <span className="block mt-2 italic text-[var(--gold-deep)] text-3xl sm:text-4xl lg:text-5xl">
-                — the dance culture
+                — The Dance Culture
               </span>
             </h1>
           </Reveal>
           <Reveal delay={220}>
             <p className="mt-8 text-[var(--ink-soft)] text-lg leading-relaxed max-w-md">
-              A quiet, rigorous home for classical dance. Precision in technique,
+              A quiet, rigorous home for Bharatanatyam. Precision in technique,
               reverence for tradition, and a teacher who began this journey at six.
             </p>
           </Reveal>
@@ -52,20 +52,6 @@ export default function Home() {
               <Link to="/guru" data-testid="home-cta-about" className="btn-outline">
                 Meet the Guru
               </Link>
-            </div>
-          </Reveal>
-          <Reveal delay={420}>
-            <div className="mt-12 grid grid-cols-3 gap-6 max-w-md">
-              {[
-                ["15+", "Years teaching"],
-                ["2", "Studios in Kharghar"],
-                ["∞", "Students &amp; Arangetrams"],
-              ].map(([k, v]) => (
-                <div key={v}>
-                  <div className="font-display text-4xl text-[var(--ink)]">{k}</div>
-                  <div className="overline mt-2" dangerouslySetInnerHTML={{ __html: v }} />
-                </div>
-              ))}
             </div>
           </Reveal>
         </div>
@@ -86,10 +72,11 @@ export default function Home() {
           </Reveal>
           <Reveal delay={300}>
             <p className="mt-10 text-[var(--ink-soft)] text-lg leading-relaxed max-w-2xl">
-              Established in {SITE.founded} by {SITE.guru} — a post-graduate
-              of Nalanda Nrityakala Mahavidyalaya, Mumbai University —
-              Nrityanjali is a sanctuary for the classical arts. Batches
-              are intentionally kept small so every student is seen.
+              Established in {SITE.founded} by {SITE.guru} — a post-graduate of
+              Nalanda Nrityakala Mahavidyalaya, Mumbai University —
+              Nrityanjali — The Dance Culture is dedicated to passing
+              Bharatanatyam on to the next generation, with rigour and reverence.
+              Batches are intentionally kept small so every student is seen.
             </p>
           </Reveal>
         </div>
@@ -101,11 +88,12 @@ export default function Home() {
           <div className="lg:col-span-4">
             <div className="overline">What we offer</div>
             <h2 className="font-display text-4xl sm:text-5xl mt-4 text-[var(--ink)]">
-              A complete classical education.
+              A complete training in Bharatanatyam.
             </h2>
             <p className="mt-6 text-[var(--ink-soft)] leading-relaxed">
-              From a child’s first araimandi to a working professional’s quiet
-              return to the art, our curriculum holds room for every kind of dancer.
+              From a child&rsquo;s first araimandi to a working professional&rsquo;s
+              quiet return to the art, our curriculum holds room for every kind
+              of dancer.
             </p>
             <Link
               to="/curriculum"
@@ -115,13 +103,14 @@ export default function Home() {
               Explore curriculum <ArrowUpRight size={14} />
             </Link>
           </div>
-          <div className="lg:col-span-8 grid sm:grid-cols-3 gap-6">
+          <div className="lg:col-span-8 grid sm:grid-cols-2 gap-6">
             {[
-              ["Standard", "7-Year Course", "Complete syllabus from adavus to varnams."],
-              ["Advanced", "Intermediate +", "For continuing students ready for depth."],
-              ["Private", "Competitions", "Short-term one-to-one, at-class or online."],
+              ["Standard", "7-Year Course", "Complete syllabus from adavus to varnams. Exams optional."],
+              ["Advanced", "Intermediate +", "For continuing students ready for greater depth."],
+              ["Private", "One-to-One", "Personal attention — at studio or online."],
+              ["Short Term", "Choreography", "Competition, event or exam preparation."],
             ].map(([tag, title, desc], i) => (
-              <Reveal key={title} delay={i * 120}>
+              <Reveal key={title} delay={i * 100}>
                 <div className="border border-[var(--border)] bg-white/40 p-8 h-full hover:bg-white/70 transition-colors duration-500">
                   <div className="overline text-[var(--gold-deep)]">{tag}</div>
                   <div className="font-display text-2xl mt-3 text-[var(--ink)]">{title}</div>
@@ -139,11 +128,13 @@ export default function Home() {
           <div className="md:col-span-8">
             <div className="overline" style={{ color: "#D4A35A" }}>Admissions open</div>
             <h2 className="font-display text-4xl sm:text-5xl mt-4">
-              Begin your training at Nrityanjali.
+              Begin your training at Nrityanjali — The Dance Culture.
             </h2>
             <p className="mt-5 text-[#F0EBE1]/80 max-w-2xl leading-relaxed">
-              Visit either of our Kharghar studios for an in-person introduction, or
-              send us a note — we’ll guide you to the batch best suited to you.
+              Open to all from <strong className="text-white">5 years onwards</strong>{" "}
+              — with no upper age limit. Visit either of our Kharghar studios, or
+              send us a note and we&rsquo;ll guide you to the batch best suited
+              to you.
             </p>
           </div>
           <div className="md:col-span-4 flex md:justify-end">

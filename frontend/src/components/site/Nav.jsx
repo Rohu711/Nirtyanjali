@@ -30,22 +30,25 @@ export default function Nav() {
         scrolled ? "backdrop-blur-xl bg-[#F9F6F0]/85 border-b border-[#E2D9C8]/60" : "bg-transparent"
       }`}
     >
-      <div className="container-x flex items-center justify-between h-16 sm:h-20">
+      <div className="container-x flex items-center justify-between h-20 sm:h-24">
         <Link
           to="/"
           data-testid="nav-logo"
-          className="flex items-baseline gap-2 group"
+          aria-label={SITE.fullName}
+          className="flex items-center gap-3 group shrink-0"
           onClick={() => setOpen(false)}
         >
-          <span className="font-display text-2xl sm:text-3xl tracking-tight text-[var(--ink)]">
-            {SITE.name}
-          </span>
-          <span className="hidden sm:inline overline text-[var(--gold-deep)]">
-            {SITE.tagline}
-          </span>
+          <img
+            src={SITE.logo}
+            alt={SITE.fullName}
+            className="h-12 sm:h-14 w-auto select-none"
+            style={{ mixBlendMode: "multiply" }}
+            draggable={false}
+          />
+          <span className="sr-only">{SITE.fullName}</span>
         </Link>
 
-        <nav className="hidden md:flex items-center gap-8 lg:gap-10">
+        <nav className="hidden md:flex items-center gap-7 lg:gap-9">
           {links.map((l) => (
             <NavLink
               key={l.to}
@@ -58,16 +61,6 @@ export default function Nav() {
             </NavLink>
           ))}
         </nav>
-
-        <a
-          href={SITE.whatsappHref}
-          target="_blank"
-          rel="noreferrer"
-          data-testid="nav-cta-enquire"
-          className="hidden md:inline-flex btn-outline"
-        >
-          Enquire
-        </a>
 
         <button
           type="button"
@@ -97,16 +90,6 @@ export default function Nav() {
               {l.label}
             </NavLink>
           ))}
-          <a
-            href={SITE.whatsappHref}
-            target="_blank"
-            rel="noreferrer"
-            data-testid="mobile-cta-enquire"
-            className="btn-outline justify-center mt-2"
-            onClick={() => setOpen(false)}
-          >
-            Enquire on WhatsApp
-          </a>
         </div>
       )}
     </header>

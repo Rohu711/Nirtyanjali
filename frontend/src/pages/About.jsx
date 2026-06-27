@@ -12,7 +12,7 @@ export default function About() {
         </Reveal>
         <Reveal delay={120}>
           <h1 className="mt-5 font-display text-5xl sm:text-6xl lg:text-7xl text-[var(--ink)] leading-[1.02] max-w-4xl">
-            A sanctuary for the classical arts in Kharghar.
+            A home for Bharatanatyam — passed on, generation to generation.
           </h1>
         </Reveal>
       </section>
@@ -39,7 +39,9 @@ export default function About() {
                 Established in <strong className="text-[var(--ink)] font-medium">{SITE.founded}</strong>{" "}
                 by {SITE.guru} — a post-graduate from the prestigious{" "}
                 <em>Nalanda Nrityakala Mahavidyalaya, Mumbai University</em> —
-                our institute is a sanctuary for the classical arts.
+                <strong className="text-[var(--ink)] font-medium"> Nrityanjali — The Dance Culture</strong>{" "}
+                is dedicated to passing Bharatanatyam on to the next generation,
+                with rigour and reverence.
               </p>
             </Reveal>
             <Reveal delay={180}>

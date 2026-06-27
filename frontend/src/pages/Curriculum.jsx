@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
-import { ArrowUpRight } from "lucide-react";
-import { COURSES, SITE, MEDIA } from "../lib/site";
+import { ArrowUpRight, GraduationCap } from "lucide-react";
+import { COURSES, ELIGIBILITY, SITE, MEDIA } from "../lib/site";
 import Reveal from "../components/site/Reveal";
 
 export default function Curriculum() {
@@ -23,20 +23,36 @@ export default function Curriculum() {
         <div className="grid lg:grid-cols-12 gap-12">
           <Reveal className="lg:col-span-5 lg:sticky lg:top-28 self-start">
             <p className="text-[var(--ink-soft)] text-lg leading-relaxed">
-              The curriculum at Nrityanjali is structured but never mechanical. Each
-              batch is small, each student is seen — and the syllabus moves at the
-              pace the art demands rather than the pace the calendar imposes.
+              The curriculum at <em>Nrityanjali — The Dance Culture</em> is
+              structured but never mechanical. Each batch is small, each student
+              is seen — and the syllabus moves at the pace the art demands rather
+              than the pace the calendar imposes.
             </p>
             <p className="mt-6 text-[var(--ink-soft)] text-lg leading-relaxed">
-              We offer both <em>group batches</em> and <em>private one-to-one</em>
-              coaching, in-studio as well as online. A placeholder for the detailed
-              syllabus document will live here; a printed copy is shared at the time
-              of admission.
+              We offer both <em>batch courses</em> and <em>private one-to-one</em>
+              {" "}training, in-studio as well as online — alongside focused
+              short-term programmes built around a single goal.
             </p>
+
+            {/* Eligibility callout */}
+            <div className="mt-10 border border-[var(--border)] bg-[var(--bg)] p-6">
+              <div className="flex items-center gap-3 text-[var(--gold-deep)]">
+                <GraduationCap size={18} />
+                <div className="overline">Eligibility</div>
+              </div>
+              <div className="mt-4 font-display text-2xl text-[var(--ink)] leading-snug">
+                {ELIGIBILITY.ageFrom} and above &middot;{" "}
+                <span className="italic">{ELIGIBILITY.ageTo}</span>
+              </div>
+              <p className="mt-3 text-sm text-[var(--ink-soft)] leading-relaxed">
+                {ELIGIBILITY.note}
+              </p>
+            </div>
+
             <div className="mt-10 grain overflow-hidden">
               <img
                 src={MEDIA.curriculum}
-                alt="Curriculum"
+                alt="Bharatanatyam students on stage"
                 className="w-full h-[40vh] object-cover"
               />
             </div>
@@ -44,7 +60,7 @@ export default function Curriculum() {
 
           <div className="lg:col-span-7 space-y-6">
             {COURSES.map((c, i) => (
-              <Reveal key={c.code} delay={i * 100}>
+              <Reveal key={c.code} delay={i * 80}>
                 <article
                   data-testid={`course-${c.code}`}
                   className="border border-[var(--border)] bg-white/40 hover:bg-white/80 transition-colors duration-500 p-8 sm:p-10"
