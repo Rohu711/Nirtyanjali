@@ -56,8 +56,8 @@ export default function Guru() {
                 Her academic foundation is uncommon in its depth. Dipti holds a
                 <em> Bachelor of Performing Arts</em> and a
                 <em> Master of Performing Arts in Dance</em>, both with First Class
-                from Nalanda Nrityakala Mahavidyalaya, Mumbai University — one of
-                respected institutions for Bharatanatyam scholarship. This
+                from Nalanda Nrityakala Mahavidyalaya, Mumbai University — one of the
+                most respected institutions for Bharatanatyam scholarship. This
                 formal grounding is visible in her teaching: the
                 lines are correct, the geometry of each pose is precise, and no
                 shortcut is permitted in the pursuit of form.
