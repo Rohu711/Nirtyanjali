@@ -1,7 +1,7 @@
 import { useState } from "react";
 import axios from "axios";
 import { toast } from "sonner";
-import { Phone, MapPin, ArrowUpRight } from "lucide-react";
+import { Phone, MapPin, ArrowUpRight, Instagram, Facebook, Globe } from "lucide-react";
 import { SITE } from "../lib/site";
 import Reveal from "../components/site/Reveal";
 
@@ -108,6 +108,51 @@ export default function Contact() {
                       </div>
                     </div>
                   ))}
+                </div>
+              </div>
+            </Reveal>
+
+            {/* Online presence */}
+            <Reveal delay={180}>
+              <div className="border-t border-[var(--border)] pt-10">
+                <div className="overline">For recent updates, follow us</div>
+                <div className="mt-5 flex flex-wrap items-center gap-3">
+                  <a
+                    href={SITE.instagram}
+                    target="_blank"
+                    rel="noreferrer"
+                    data-testid="contact-instagram"
+                    aria-label="Instagram"
+                    className="inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-[var(--border)] hover:border-[var(--ink)] hover:bg-[var(--ink)] hover:text-[var(--bg)] transition-all duration-300 text-sm"
+                  >
+                    <Instagram size={16} /> Instagram
+                  </a>
+                  <a
+                    href={SITE.facebook}
+                    target="_blank"
+                    rel="noreferrer"
+                    data-testid="contact-facebook"
+                    aria-label="Facebook"
+                    className="inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-[var(--border)] hover:border-[var(--ink)] hover:bg-[var(--ink)] hover:text-[var(--bg)] transition-all duration-300 text-sm"
+                  >
+                    <Facebook size={16} /> Facebook
+                  </a>
+                </div>
+                <p className="mt-4 text-xs text-[var(--ink-soft)] tracking-wide">
+                  {SITE.instagramHandle}
+                </p>
+
+                <div className="mt-8 flex items-start gap-3 text-sm text-[var(--ink-soft)]">
+                  <Globe size={16} className="mt-0.5 shrink-0 text-[var(--gold-deep)]" />
+                  <div>
+                    <div className="overline text-[var(--gold-deep)]">Website</div>
+                    <div
+                      data-testid="contact-website"
+                      className="mt-1 font-display text-lg text-[var(--ink)] break-all"
+                    >
+                      {typeof window !== "undefined" ? window.location.host : ""}
+                    </div>
+                  </div>
                 </div>
               </div>
             </Reveal>

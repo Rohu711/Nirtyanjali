@@ -8,6 +8,9 @@ export const SITE = {
   phone: "+91 8369315481",
   phoneHref: "tel:+918369315481",
   whatsappHref: "https://wa.me/918369315481",
+  instagram: "https://www.instagram.com/nrityanjali_thedanceculture/",
+  facebook: "https://www.facebook.com/dipti.haldankar.7/about",
+  instagramHandle: "@nrityanjali_thedanceculture",
   founded: 2011,
   guru: "Smt. Dipti Rohan Masurkar",
   affiliations: [
@@ -70,7 +73,13 @@ export const GALLERY_CATEGORIES = [
     name: "Our Annual Function",
     description:
       "The yearly gathering of students, families, and the wider Nrityanjali community.",
-    images: [],
+    images: [
+      "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/y00620dj_AMMU1514.jpg",
+      "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/lybb8n0j__MG_8885.jpg",
+      "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/lruvpu9g__MG_8135.jpg",
+      "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/4z5bw5it_AMMU3957.jpg",
+      "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/41eed5vq_AMMU1844.jpg",
+    ],
   },
   {
     id: "dance-sabha",

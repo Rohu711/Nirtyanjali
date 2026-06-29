@@ -36,7 +36,7 @@ export default function Footer() {
               ["Home", "/"],
               ["About", "/about"],
               ["Guru", "/guru"],
-              ["Curriculum", "/curriculum"],
+              ["Curriculum & Batches", "/curriculum"],
               ["Gallery", "/gallery"],
               ["Contact", "/contact"],
             ].map(([label, to]) => (
