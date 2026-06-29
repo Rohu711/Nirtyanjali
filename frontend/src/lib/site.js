@@ -54,9 +54,29 @@ export const GALLERY_CATEGORIES = [
   },
   {
     id: "performances",
-    name: "Performances",
+    name: "Performances &amp; Events",
     description:
-      "Stage appearances across Mumbai, Navi Mumbai, Goa, Chennai and Singapore.",
+      "Stage appearances and festival invitations across Mumbai, Navi Mumbai, Goa, Chennai and Singapore.",
+    images: [
+      "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/sw13hm63_G3%20%28294%29.jpg",
+      "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/f3s1no4s_NCPA%20MUDRA.png",
+      "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/0d3zj31w_DSC_4343%20%281%29.jpg",
+      "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/hlkiywj0_2K7A3605.jpg",
+      "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/dhbsgszo_DSC_3870.jpg",
+    ],
+  },
+  {
+    id: "annual-function",
+    name: "Our Annual Function",
+    description:
+      "The yearly gathering of students, families, and the wider Nrityanjali community.",
+    images: [],
+  },
+  {
+    id: "dance-sabha",
+    name: "Dance Sabha",
+    description:
+      "Intimate sabha evenings where students present their learning to a discerning audience.",
     images: [],
   },
   {
@@ -64,13 +84,6 @@ export const GALLERY_CATEGORIES = [
     name: "Class &amp; Studio",
     description:
       "Glimpses of daily training — adavus, abhinaya, and the quiet rigour of the studio.",
-    images: [],
-  },
-  {
-    id: "events",
-    name: "Events &amp; Celebrations",
-    description:
-      "Special evenings, festivals and gatherings at Nrityanjali.",
     images: [],
   },
 ];

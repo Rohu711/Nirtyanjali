@@ -109,30 +109,25 @@ export default function Gallery() {
         {hasImages ? (
           <div
             data-testid="gallery-grid"
-            className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4"
+            className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4"
           >
-            {activeCategory.images.map((src, i) => {
-              const tall = i % 5 === 0 || i % 5 === 3;
-              return (
-                <Reveal key={src} delay={(i % 4) * 70}>
-                  <button
-                    type="button"
-                    data-testid={`gallery-tile-${i}`}
-                    onClick={() => openLightbox(i)}
-                    className={`gallery-tile group block w-full ${
-                      tall ? "row-span-2 aspect-[3/4]" : "aspect-square"
-                    } overflow-hidden grain`}
-                  >
-                    <img
-                      src={src}
-                      alt={`${activeCategory.name} — ${i + 1}`}
-                      loading="lazy"
-                      className="w-full h-full object-cover"
-                    />
-                  </button>
-                </Reveal>
-              );
-            })}
+            {activeCategory.images.map((src, i) => (
+              <Reveal key={src} delay={(i % 4) * 70}>
+                <button
+                  type="button"
+                  data-testid={`gallery-tile-${i}`}
+                  onClick={() => openLightbox(i)}
+                  className="gallery-tile group block w-full aspect-square overflow-hidden grain"
+                >
+                  <img
+                    src={src}
+                    alt={`${activeCategory.name} — ${i + 1}`}
+                    loading="lazy"
+                    className="w-full h-full object-cover"
+                  />
+                </button>
+              </Reveal>
+            ))}
           </div>
         ) : (
           <Reveal>
