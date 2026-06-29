@@ -38,6 +38,43 @@ export const SITE = {
   ],
 };
 
+export const GALLERY_CATEGORIES = [
+  {
+    id: "arangetrams",
+    name: "Students' Arangetrams",
+    description:
+      "The formal stage debut — the truest measure of a dancer's readiness to stand before an audience alone.",
+    images: [
+      "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/m1chyn27_Arangetram.png",
+      "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/rxdru3mw_0Q3A7869.jpg",
+      "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/s96hl8vz_3W5A0375.jpg",
+      "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/e7jnkdqg_DSC_4536.jpg",
+      "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/iddygo2e_DSC_4737.jpg",
+    ],
+  },
+  {
+    id: "performances",
+    name: "Performances",
+    description:
+      "Stage appearances across Mumbai, Navi Mumbai, Goa, Chennai and Singapore.",
+    images: [],
+  },
+  {
+    id: "classes",
+    name: "Class &amp; Studio",
+    description:
+      "Glimpses of daily training — adavus, abhinaya, and the quiet rigour of the studio.",
+    images: [],
+  },
+  {
+    id: "events",
+    name: "Events &amp; Celebrations",
+    description:
+      "Special evenings, festivals and gatherings at Nrityanjali.",
+    images: [],
+  },
+];
+
 export const MEDIA = {
   logo: "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/nl74eqbq_Add%20a%20heading.png",
   hero: "https://customer-assets.emergentagent.com/job_natyam-academy-1/artifacts/isj5t5kj__MG_8062.jpg",

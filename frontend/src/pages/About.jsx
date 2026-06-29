@@ -89,56 +89,43 @@ export default function About() {
         </div>
       </section>
 
-      {/* Guru — teaser, full bio lives on /guru */}
+      {/* Guru — minimal text teaser, full bio lives on /guru */}
       <section className="section-y bg-[var(--surface)]">
-        <div className="container-x">
-          <div className="grid lg:grid-cols-12 gap-12 items-center">
-            <Reveal className="lg:col-span-5">
-              <div className="grain overflow-hidden">
-                <img
-                  src={MEDIA.guruPortrait}
-                  alt="Guru Dipti Rohan Masurkar"
-                  className="w-full h-[55vh] object-cover object-top"
-                />
-              </div>
-            </Reveal>
-
-            <div className="lg:col-span-7 lg:pl-8">
-              <Reveal>
-                <div className="overline text-[var(--gold-deep)]">The Guru</div>
-              </Reveal>
-              <Reveal delay={120}>
-                <h2 className="font-display text-5xl sm:text-6xl lg:text-7xl mt-4 text-[var(--ink)] leading-[1.02]">
-                  Smt. Dipti Rohan Masurkar
-                </h2>
-              </Reveal>
-              <Reveal delay={200}>
-                <div className="mt-6 overline">BPA &middot; MPA &middot; First Class</div>
-                <p className="mt-2 text-sm text-[var(--ink-soft)]">
-                  Nalanda Nrityakala Mahavidyalaya, Mumbai University
-                </p>
-              </Reveal>
-              <Reveal delay={280}>
-                <p className="mt-8 text-[var(--ink-soft)] text-lg leading-relaxed max-w-2xl">
-                  She discovered Bharatanatyam at six and never let it go. Trained
-                  under <em>Padmashree Dr. Kanak Rele</em> and{" "}
-                  <em>Acharya Malati Agneswaran</em>, Dipti founded Nrityanjali in
-                  2011 with a clear conviction: that this art must be transmitted
-                  whole — its aesthetics, its spiritual grammar, and the
-                  guru-shishya relationship intact.
-                </p>
-              </Reveal>
-              <Reveal delay={360}>
-                <Link
-                  to="/guru"
-                  data-testid="about-link-guru"
-                  className="mt-8 inline-flex items-center gap-2 link-underline text-sm tracking-widest uppercase text-[var(--ink)]"
-                >
-                  Read her full journey &rarr;
-                </Link>
-              </Reveal>
+        <div className="container-x max-w-4xl text-center">
+          <Reveal>
+            <div className="divider-ornament overline justify-center inline-flex text-[var(--gold-deep)]">
+              The Guru
             </div>
-          </div>
+          </Reveal>
+          <Reveal delay={120}>
+            <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl mt-6 text-[var(--ink)] leading-[1.05]">
+              Smt. Dipti Rohan Masurkar
+            </h2>
+          </Reveal>
+          <Reveal delay={200}>
+            <p className="mt-5 overline">BPA &middot; MPA &middot; First Class</p>
+            <p className="mt-1 text-sm text-[var(--ink-soft)]">
+              Nalanda Nrityakala Mahavidyalaya, Mumbai University
+            </p>
+          </Reveal>
+          <Reveal delay={280}>
+            <p className="mt-8 mx-auto max-w-2xl text-[var(--ink-soft)] text-lg leading-relaxed">
+              She discovered Bharatanatyam at six and never let it go. Trained
+              under <em>Padmashree Dr. Kanak Rele</em> and{" "}
+              <em>Acharya Malati Agneswaran</em>, Dipti founded Nrityanjali — The
+              Dance Culture in 2011 with a clear conviction: that this art must
+              be transmitted whole.
+            </p>
+          </Reveal>
+          <Reveal delay={360}>
+            <Link
+              to="/guru"
+              data-testid="about-link-guru"
+              className="mt-10 inline-flex btn-outline"
+            >
+              Read about the Guru &rarr;
+            </Link>
+          </Reveal>
         </div>
       </section>
     </div>
