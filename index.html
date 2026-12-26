@@ -541,9 +541,45 @@ blockquote{
 .h-full{height:100%;}
 .overflow-hidden{overflow:hidden;}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+  /* ===== Welcome popup banner ===== */
+#promoPopup{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(0,0,0,.72);}
+#promoPopup.show{display:flex;animation:promoFade .35s ease;}
+.promo-box{position:relative;width:min(92vw,90vh,520px);border-radius:14px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.5);background:#000;}
+.promo-box img{display:block;width:100%;height:auto;}
+.promo-close{position:absolute;top:10px;right:10px;width:36px;height:36px;border:0;border-radius:50%;background:rgba(255,255,255,.92);color:#111;font-size:22px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.4);}
+.promo-bar{position:absolute;left:0;bottom:0;height:4px;width:100%;background:#d4af37;transform-origin:left;animation:promoBar 10s linear forwards;}
+@keyframes promoFade{from{opacity:0}to{opacity:1}}
+@keyframes promoBar{from{transform:scaleX(1)}to{transform:scaleX(0)}}
 </style>
 </head>
+  <script>
+(function(){
+  var popup=document.getElementById('promoPopup');
+  var img=popup.querySelector('img');
+  var timer;
+  window.closePromo=function(){
+    popup.classList.remove('show');
+    document.body.style.overflow='';
+    clearTimeout(timer);
+  };
+  function openPromo(){
+    popup.classList.add('show');
+    document.body.style.overflow='hidden';
+    timer=setTimeout(closePromo,10000);
+  }
+  if(img.complete&&img.naturalWidth){openPromo();}
+  else{img.addEventListener('load',openPromo);}
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closePromo();});
+})();
+</script>
 <body>
+  <div id="promoPopup" role="dialog" aria-modal="true" aria-label="Admissions open at Nrityanjali" onclick="if(event.target===this)closePromo()">
+  <div class="promo-box">
+    <button class="promo-close" onclick="closePromo()" aria-label="Close">&times;</button>
+    <img src="images/banner.jpg" alt="Nrityanjali Bharatanatyam Training Institute, now in Sector 34/E Kharghar. Admissions open. WhatsApp 8369 315 481" />
+    <div class="promo-bar"></div>
+  </div>
+</div>
 
 <div id="browser-notice">
   <span>For the best viewing experience, please open this site in Chrome or another browser.</span>
